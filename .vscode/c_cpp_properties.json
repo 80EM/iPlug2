@@ -21,8 +21,7 @@
         {
             "name": "Mac",
             "includePath": [
-                "${commonIncludePaths}",
-                "${workspaceFolder}/../../Dependencies/Build/mac/include/**"
+                "${commonIncludePaths}"
             ],
             "defines": [
                 "${commonDefs}",
